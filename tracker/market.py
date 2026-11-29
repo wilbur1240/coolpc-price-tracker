@@ -135,6 +135,6 @@ def weekly_digest(cfg: dict, hist: dict, date: str) -> str:
         if not c.get("price"):
             continue
         p = (base or {}).get("entries", {}).get(e["name"], {}).get("price") if base else None
-        chg = f"（{(c['price'] - p) / p * 100:+.1f}%）" if p else ""
+        chg = ("（持平）" if p == c["price"] else f"（{(c['price'] - p) / p * 100:+.1f}%）") if p else ""
         lines.append(f"・{e['name']} {fmt(c['price'])}{chg}")
     return "\n".join(lines) if len(lines) > 1 else ""
