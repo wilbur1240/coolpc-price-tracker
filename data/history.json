@@ -110,7 +110,361 @@
   "alerts_sent": [
    "🎯 PSU 850W 達到目標價：2,390 ≤ 3,500（｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX）",
    "🎯 散熱器 達到目標價：1,490 ≤ 1,500（｛利民 Phantom Spirit 120｝7導管(6mm)/雙塔雙扇/高15）"
-  ]
+  ],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen4 1TB SSD",
+       "price": 169000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "NVIDIA DGX Spark GB10 / 128G / Gen4 4TB SSD",
+       "price": 199500
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X(6144)/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X(6144)/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 2
+    },
+    "RTX 5070 Ti": {
+     "price": 45990,
+     "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年",
+     "count": 9
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 15
+    },
+    "RX 9070 XT": {
+     "price": 29990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 18
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14500,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+     "count": 50
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 34
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 19
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 9
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 65
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 26
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 45990,
+      "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 29990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4880,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7265k": {
+      "price": 9800,
+      "name": "｛Intel Core Ultra 7 265K｝【20核】3.9G(↑5.4G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5800,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /UHD730 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-19": {
   "items": {
@@ -217,7 +571,361 @@
   },
   "count": 6608,
   "alerts": [],
-  "alerts_sent": []
+  "alerts_sent": [],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen4 1TB SSD",
+       "price": 169000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "NVIDIA DGX Spark GB10 / 128G / Gen4 4TB SSD",
+       "price": 199500
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X(6144)/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X(6144)/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 2
+    },
+    "RTX 5070 Ti": {
+     "price": 45990,
+     "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年",
+     "count": 9
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 15
+    },
+    "RX 9070 XT": {
+     "price": 29990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 17
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14500,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+     "count": 50
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 34
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 19
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 9
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 64
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 26
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 45990,
+      "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 29990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4880,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7265k": {
+      "price": 9800,
+      "name": "｛Intel Core Ultra 7 265K｝【20核】3.9G(↑5.4G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5800,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /UHD730 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-20": {
   "items": {
@@ -324,7 +1032,361 @@
   },
   "count": 6609,
   "alerts": [],
-  "alerts_sent": []
+  "alerts_sent": [],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen4 1TB SSD",
+       "price": 169000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "NVIDIA DGX Spark GB10 / 128G / Gen4 4TB SSD",
+       "price": 199500
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X(6144)/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X(6144)/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 2
+    },
+    "RTX 5070 Ti": {
+     "price": 45990,
+     "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年",
+     "count": 9
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 15
+    },
+    "RX 9070 XT": {
+     "price": 28990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 18
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14500,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+     "count": 50
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 34
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 19
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 9
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 64
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 26
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 45990,
+      "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 28990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4880,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7265k": {
+      "price": 9800,
+      "name": "｛Intel Core Ultra 7 265K｝【20核】3.9G(↑5.4G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5800,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /UHD730 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-21": {
   "items": {
@@ -515,7 +1577,361 @@
    }
   },
   "alerts": [],
-  "alerts_sent": []
+  "alerts_sent": [],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen4 1TB SSD",
+       "price": 169000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "NVIDIA DGX Spark GB10 / 128G / Gen4 4TB SSD",
+       "price": 199500
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 2
+    },
+    "RTX 5070 Ti": {
+     "price": 45990,
+     "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年",
+     "count": 9
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 15
+    },
+    "RX 9070 XT": {
+     "price": 28990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 18
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14500,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+     "count": 51
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 34
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 19
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 10
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 64
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 26
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 45990,
+      "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 28990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4880,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7265k": {
+      "price": 9800,
+      "name": "｛Intel Core Ultra 7 265K｝【20核】3.9G(↑5.4G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5800,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /UHD730 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-22": {
   "items": {
@@ -706,7 +2122,361 @@
    }
   },
   "alerts": [],
-  "alerts_sent": []
+  "alerts_sent": [],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen4 1TB SSD",
+       "price": 169000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "NVIDIA DGX Spark GB10 / 128G / Gen4 4TB SSD",
+       "price": 199500
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 2
+    },
+    "RTX 5070 Ti": {
+     "price": 45990,
+     "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年",
+     "count": 9
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 15
+    },
+    "RX 9070 XT": {
+     "price": 28990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 18
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14500,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+     "count": 51
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 34
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 19
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 10
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 64
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 26
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 45990,
+      "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 28990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4880,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7265k": {
+      "price": 9800,
+      "name": "｛Intel Core Ultra 7 265K｝【20核】3.9G(↑5.4G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5800,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /UHD730 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-23": {
   "items": {
@@ -897,7 +2667,361 @@
    }
   },
   "alerts": [],
-  "alerts_sent": []
+  "alerts_sent": [],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen4 1TB SSD",
+       "price": 169000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "NVIDIA DGX Spark GB10 / 128G / Gen4 4TB SSD",
+       "price": 199500
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 2
+    },
+    "RTX 5070 Ti": {
+     "price": 45990,
+     "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年",
+     "count": 8
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 15
+    },
+    "RX 9070 XT": {
+     "price": 28990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 18
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14500,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+     "count": 51
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 34
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 19
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 10
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 64
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 25
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 45990,
+      "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 28990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4880,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7265k": {
+      "price": 9800,
+      "name": "｛Intel Core Ultra 7 265K｝【20核】3.9G(↑5.4G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5800,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /UHD730 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-24": {
   "items": {
@@ -1088,7 +3212,361 @@
    }
   },
   "alerts": [],
-  "alerts_sent": []
+  "alerts_sent": [],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen4 1TB SSD",
+       "price": 169000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "NVIDIA DGX Spark GB10 / 128G / Gen4 4TB SSD",
+       "price": 199500
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 3
+    },
+    "RTX 5070 Ti": {
+     "price": 45990,
+     "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年",
+     "count": 10
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 20
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 15
+    },
+    "RX 9070 XT": {
+     "price": 28990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 18
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14500,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+     "count": 51
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 34
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 19
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 10
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 64
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 25
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 45990,
+      "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 28990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4880,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7265k": {
+      "price": 9800,
+      "name": "｛Intel Core Ultra 7 265K｝【20核】3.9G(↑5.4G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5800,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /UHD730 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-25": {
   "items": {
@@ -1448,7 +3926,357 @@
    }
   },
   "alerts": [],
-  "alerts_sent": []
+  "alerts_sent": [],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen4 1TB SSD",
+       "price": 169000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 5
+    },
+    "RTX 5070 Ti": {
+     "price": 45990,
+     "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年",
+     "count": 10
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 14
+    },
+    "RX 9070 XT": {
+     "price": 28990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 19
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14500,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片",
+     "count": 51
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 34
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 19
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 10
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 70
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 25
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 45990,
+      "name": "限搭機｛華碩 PRIME-RTX5070TI-O16G｝2527MHz/31cm/三風扇/註五年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 28990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4880,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7265k": {
+      "price": 9800,
+      "name": "｛Intel Core Ultra 7 265K｝【20核】3.9G(↑5.4G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5800,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /UHD730 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-26": {
   "items": {
@@ -1784,7 +4612,345 @@
   ],
   "alerts_sent": [
    "⚠️ ELEGOO Centauri Carbon 2 今天所有價格來源都失敗：主要通路（BigGo 比價） HTTP 429"
-  ]
+  ],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 5
+    },
+    "RTX 5070 Ti": {
+     "price": 47990,
+     "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年",
+     "count": 9
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 14
+    },
+    "RX 9070 XT": {
+     "price": 29990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 16
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14700,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片, $14500↗",
+     "count": 51
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 34
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 18
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 10
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 70
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 24
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 47990,
+      "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 29990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4580,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-27": {
   "items": {
@@ -2108,7 +5274,345 @@
    }
   },
   "alerts": [],
-  "alerts_sent": []
+  "alerts_sent": [],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 4
+    },
+    "RTX 5070 Ti": {
+     "price": 47990,
+     "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年",
+     "count": 9
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 14
+    },
+    "RX 9070 XT": {
+     "price": 29990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 15
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14700,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片, $14500↗",
+     "count": 51
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 33
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 18
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 10
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 70
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 24
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 47990,
+      "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 29990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4580,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-28": {
   "items": {
@@ -2412,7 +5916,349 @@
    "🎯 SSD KC3000 2TB 達到目標價：11,000 ≤ 11,000（｛金士頓 KC3000 2TB｝/Gen4 PCIe 4.0/讀7000/寫70）",
    "🎯 顯示卡 5060Ti 16G 達到目標價：26,590 ≤ 26,590（｛華碩 PRIME-RTX5060TI-16G｝2602MHz/31cm/三風扇）",
    "🎯 機殼＋電源 達到目標價：3,590 ≤ 3,590（Montech Air 903 MAX 黑/玻璃透側/E-ATX+Montech）"
-  ]
+  ],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 3
+    },
+    "RTX 5070 Ti": {
+     "price": 47990,
+     "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年",
+     "count": 9
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 14
+    },
+    "RX 9070 XT": {
+     "price": 29990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 15
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14700,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片, $14500↗",
+     "count": 51
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 33
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 18
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 10
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 70
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 24
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 47990,
+      "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 29990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4580,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5800,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /UHD730 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  },
  "2026-11-29": {
   "items": {
@@ -2704,6 +6550,348 @@
    }
   },
   "alerts": [],
-  "alerts_sent": []
+  "alerts_sent": [],
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 175900
+      },
+      {
+       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
+       "price": 210000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 229000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 245900
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "Lenovo Yoga Pro 9 Spark N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ Spark N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "RTX 5080": {
+     "price": 60888,
+     "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
+     "count": 3
+    },
+    "RTX 5070 Ti": {
+     "price": 47990,
+     "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年",
+     "count": 9
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 19
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 25590,
+     "name": "｛華碩 DUAL-RTX5060TI-O16G｝2632MHz/23cm/雙風扇/註冊四年保固",
+     "count": 14
+    },
+    "RX 9070 XT": {
+     "price": 29990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 15
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 11550,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 15000,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": 21500,
+     "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】",
+     "count": 1
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14700,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片, $14500↗",
+     "count": 51
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial 64GB(雙通32GB*2) DDR5 5600｝/CL46(原生顆粒)",
+     "count": 33
+    },
+    "2TB Gen4": {
+     "price": 7888,
+     "name": "｛金士頓 NV3 2TB｝/Gen4 PCIe 4.0/讀6000/寫5000【五年保】",
+     "count": 18
+    },
+    "4TB Gen4": {
+     "price": 14999,
+     "name": "｛致態 ZhiTai Ti600 4TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送飲料提袋~",
+     "count": 11
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 10
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 70
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 24
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 15890,
+      "name": "｛ZOTAC RTX3060 Twin Edge｝1777MHz/23cm/雙風扇/註四年 *送 全漢 650W(金牌)"
+     },
+     "rtx5050": {
+      "price": 12888,
+      "name": "｛INNO3D RTX5050 8GB TWIN X2｝2572MHz/22.5cm/雙風扇/註冊四年"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 47990,
+      "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年"
+     },
+     "rtx5080": {
+      "price": 60888,
+      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年"
+     },
+     "rtx6000": {
+      "price": 279900,
+      "name": "｛麗臺 NVIDIA RTX 6000 Ada 48GB GDDR6｝26.67cm/三年保固"
+     },
+     "rx7650gre": {
+      "price": 11990,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 18990,
+      "name": "裝機價｛華碩 ATS-RX9070GRE-O12G｝2880MHz/31cm/三風扇/免註冊五年保 [獨家-巨齒鯊]"
+     },
+     "rx9070": {
+      "price": 26000,
+      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 29990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4580,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5800,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /內顯Xe-core【代理盒裝】"
+     },
+     "ultra5245k": {
+      "price": 6650,
+      "name": "｛Intel Core Ultra 5 245K｝【14核】4.2G(↑5.2G) /24M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11500,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "ultra9285k": {
+      "price": 21500,
+      "name": "｛Intel Core Ultra 9 285K｝【24核】3.7G(↑5.7G) /36M /內顯Xe-core /無風扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4300,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /UHD730 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 5300,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 6350,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /UHD730 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 11000,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /UHD770 /65W 【代理盒裝】"
+     },
+     "i5-12400f": {
+      "price": 4850,
+      "name": "｛Intel i5-12400F｝【6核/12緒】2.5G(↑4.4G) /18M /無內顯 /65w 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5800,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /UHD730 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2099,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W /12nm /代理商三年保 /含內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝(含風扇)【6核/12緒】3.7G(↑4.6G)代理商三年保~搭機價~"
+     },
+     "r55600": {
+      "price": 4990,
+      "name": "｛AMD R5 5600GT｝代理盒裝【6核/12緒】3.6G(↑4.6G)65W /含內顯/7nm"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年紀念版 AM4輝煌十載【8核/16緒】3.4G(↑4.5G)105W/7nm"
+     },
+     "r57500": {
+      "price": 4890,
+      "name": "｛AMD R5 7500F MPK｝(含風扇)【6核/12緒】3.7G(↑5.0G)代理商三年保"
+     },
+     "r77700": {
+      "price": 7290,
+      "name": "｛AMD R7 7700 MPK｝(代理含風扇)【8核/16緒】3.8G(↑5.3G)65W /具內顯 /代理商三年保"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D Tray盤｝【8核/16緒】4.2G(↑5.0G)96M/120W/具內顯三年保"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F盒｝【6核/12緒】4.2G(↑4.7G)65W【任搭主機板】"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝【6核/12緒】4.3G(↑5.0G)65W /RDNA 3內顯 /內建NPU支持AI"
+     },
+     "r59600x": {
+      "price": 8150,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /具RDNA內顯"
+     },
+     "r79700x": {
+      "price": 11550,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /具RDNA內顯"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /具內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r79800x3d": {
+      "price": 15000,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /具RDNA內顯"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/具內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /具內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /具內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝雙3D-V-Cache技術【16核/32緒】4.3G(↑5.6G)200W /具內顯"
+     }
+    }
+   }
+  }
  }
 }

@@ -14,6 +14,8 @@ import os
 
 import requests
 
+from . import market
+
 CHANGE_PCT = 5.0
 
 
@@ -54,6 +56,7 @@ def compute_alerts(cfg: dict, hist: dict, date: str) -> list[str]:
             out.append(f"⚠️ {s} 今天找不到符合品項（缺貨或改名？）")
     out += product_alerts(cfg, hist, date)
     out += chain_alerts(cfg, hist, date)
+    out += market.alerts(cfg, hist, date, CHANGE_PCT)
     return out
 
 
@@ -137,6 +140,9 @@ def daily_summary(cfg: dict, hist: dict, date: str) -> str:
             line += f"\n{prod['slot']} 最低 {fmt(b['price'])}（{b['source']}）" + (f"，目標 {fmt(tp)}" if tp else "")
         else:
             line += f"\n{prod['slot']} 今天沒有符合的報價"
+    digest = market.weekly_digest(cfg, hist, date)
+    if digest:
+        line += "\n\n" + digest
     return line
 
 

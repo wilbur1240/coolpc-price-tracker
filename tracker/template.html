@@ -41,6 +41,8 @@ tr.opt td{background:var(--optbg)}tr.miss td{background:var(--missbg)}
 input,select{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);min-width:0}
 #q{flex:1 1 220px}
 h3{font-size:16px;margin:22px 0 4px}
+.spark{width:90px;height:22px;display:block}.spark polyline{fill:none;stroke:var(--acc);stroke-width:1.5}.new{display:inline-block;font-size:11px;border-radius:5px;padding:0 5px;background:var(--hitbg);color:var(--dn);margin-left:4px}
+.mk td{font-size:14px}.mk .nm{max-width:420px}
 a.ext{color:var(--acc);text-decoration:none}a.ext:hover{text-decoration:underline}
 .offers td{font-size:14px}.err{margin-top:6px}
 #list td{font-size:14px}#list th.sort{cursor:pointer;user-select:none}
@@ -63,6 +65,7 @@ a.ext{color:var(--acc);text-decoration:none}a.ext:hover{text-decoration:underlin
 <div class=cards id=cards></div>
 <h2>目標配置 <span class="mut small" id=hits></span></h2>
 <div class=wrap><table id=tgt><thead><tr><th>部件</th><th>今日最便宜的符合品項</th><th class=r>數量</th><th class=r>單價</th><th class=r>較前次</th><th class=r>歷史最低</th><th class=r>目標價</th></tr></thead><tbody></tbody></table></div>
+<div id=marketSec></div>
 <div id=chainSec></div>
 <div id=prodSec></div>
 <h2>總價走勢</h2>
@@ -150,6 +153,51 @@ tb.querySelectorAll('tr').forEach(tr=>tr.onclick=()=>{pick(tr.dataset.s);$('item
 
 const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'';
 const link=(u,t)=>{u=safeUrl(u);return u?`<a class=ext href="${esc(u)}" target=_blank rel="noopener nofollow">${t}</a>`:t;};
+
+// market watch
+const MK=cfg.market;
+if(MK&&cur.market){
+ const mdates=dates.filter(d=>H[d].market&&d<=date);
+ const val=(d,n)=>{const e=H[d].market.entries[n];return e&&e.price!=null?e.price:null;};
+ const ago=(n,days)=>{const t=new Date(date);t.setDate(t.getDate()-days);const lim=t.toISOString().slice(0,10);
+   const ds=mdates.filter(d=>d<=lim);return ds.length?val(ds[ds.length-1],n):null;};
+ const pct=(c,o)=>c==null||o==null?'<span class=mut>—</span>':c===o?'<span class=mut>±0</span>':`<span class=${c<o?'dn':'up'}>${c<o?'▼':'▲'}${(Math.abs(c-o)/o*100).toFixed(1)}%</span>`;
+ const spark=n=>{const v=mdates.map(d=>val(d,n)).filter(x=>x!=null);if(v.length<2)return '';
+   const lo=Math.min(...v),hi=Math.max(...v),r=hi-lo||1;
+   return `<svg class=spark viewBox="0 0 90 22"><polyline points="${v.map((x,i)=>`${(i*88/(v.length-1)+1).toFixed(1)},${(20-(x-lo)*18/r).toFixed(1)}`).join(' ')}"/></svg>`;};
+ const weekAgo=(()=>{const t=new Date(date);t.setDate(t.getDate()-7);return t.toISOString().slice(0,10);})();
+ const firstSeen={};
+ mdates.forEach(d=>Object.entries(H[d].market.entries).forEach(([n,e])=>(e.items||[]).forEach(i=>{const k=n+'|'+i.name;if(!(k in firstSeen))firstSeen[k]=d;})));
+ let h=`<h2>市場行情 <span class="mut small">· 原價屋每日最低價，追蹤 ${mdates.length} 天</span></h2>`;
+ MK.groups.forEach(g=>{
+  const lists=g.entries.filter(e=>e.mode==='list'),mins=g.entries.filter(e=>e.mode!=='list');
+  h+=`<h3>${esc(g.name)}</h3>`;
+  lists.forEach(e=>{
+   const items=(cur.market.entries[e.name]||{}).items||[];
+   const pv=prev&&prev.market&&prev.market.entries[e.name]?Object.fromEntries((prev.market.entries[e.name].items||[]).map(i=>[i.name,i.price])):{};
+   h+=`<div class="mut small" style="margin:6px 0 4px">${esc(e.name)}：${items.length} 款</div><div class=wrap><table class=mk><tbody>`+
+    (items.map(i=>{const fs=firstSeen[e.name+'|'+i.name];const isNew=fs&&fs>mdates[0]&&fs>=weekAgo;
+      return `<tr><td class=nm>${esc(i.name)}${isNew?`<span class=new>${esc(fs.slice(5))} 新上架</span>`:''}</td><td class=r>${fmt(i.price)}</td><td class=r>${delta(i.price,pv[i.name]??null)}</td></tr>`;}).join('')||'<tr><td class=mut>原價屋目前沒有</td></tr>')+
+    '</tbody></table></div>';
+  });
+  if(mins.length){
+   h+=`<div class=wrap style="margin-top:6px"><table class=mk><thead><tr><th>項目</th><th class=r>今日最低</th><th class=r>較前次</th><th class=r>7 天</th><th class=r>追蹤最低</th><th>走勢</th><th class=r>筆數</th></tr></thead><tbody>`+
+    mins.map(e=>{const c=cur.market.entries[e.name]||{};const all=mdates.map(d=>val(d,e.name)).filter(x=>x!=null);
+     const p=prev&&prev.market?val(prevDates.filter(d=>H[d].market).slice(-1)[0],e.name):null;
+     return `<tr><td title="${esc(c.name||'')}">${esc(e.name)}${c.name&&c.name.includes('限搭機')?' <span class="badge">限搭機</span>':''}</td>`+
+      `<td class=r title="${esc(c.name||'')}">${c.price!=null?fmt(c.price):'<span class=mut>沒貨</span>'}</td><td class=r>${delta(c.price??null,p)}</td><td class=r>${pct(c.price??null,ago(e.name,7))}</td>`+
+      `<td class=r>${all.length?fmt(Math.min(...all)):'—'}</td><td>${spark(e.name)}</td><td class="r mut">${c.count||0}</td></tr>`;}).join('')+
+    '</tbody></table></div>';
+  }
+ });
+ const arr=cur.market.arrivals||{};const seen={};
+ mdates.filter(d=>d<date).forEach(d=>Object.entries(H[d].market.arrivals||{}).forEach(([a,ks])=>{seen[a]=seen[a]||new Set();Object.keys(ks).forEach(k=>seen[a].add(k));}));
+ const recent=[];
+ (MK.arrivals||[]).forEach(a=>{const fs={};mdates.forEach(d=>Object.keys((H[d].market.arrivals||{})[a.name]||{}).forEach(k=>{if(!(k in fs))fs[k]=d;}));
+   Object.entries(fs).forEach(([k,d])=>{if(d>mdates[0]&&d>=weekAgo){const v=(arr[a.name]||{})[k];recent.push(`${esc(k.toUpperCase())}（${esc(d.slice(5))}${v?'，'+fmt(v.price):''}）`);}});});
+ h+=`<div class="mut small" style="margin-top:8px">新型號監看：${(MK.arrivals||[]).map(a=>esc(a.name)).join('、')}。最近 7 天新出現：${recent.length?recent.join('、'):'無'}。滑鼠移到項目上可看最低價的品名。</div>`;
+ $('marketSec').innerHTML=h;
+}
 
 // chain-store comparison
 const CH=cur.chains;

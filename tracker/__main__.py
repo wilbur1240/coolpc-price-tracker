@@ -6,7 +6,7 @@ import os
 import sys
 from pathlib import Path
 
-from . import notify, store
+from . import market, notify, store
 from .fetch import FetchError, decode, fetch
 from .match import in_category, match_config
 from .parse import category_counts, parse_html, parse_pipe_txt
@@ -66,6 +66,8 @@ def cmd_run(args) -> int:
     hist = store.load_history()
     entry = match_config(cfg, rows)
     entry["count"] = len(rows)
+    if cfg.get("market"):
+        entry["market"] = market.compute(cfg, rows)
     old = hist.get(date, {})
     if cfg.get("products") and not args.skip_products:
         entry["products"] = track_all(cfg)
@@ -175,6 +177,24 @@ def cmd_local(args) -> int:
     return 0
 
 
+def cmd_market_backfill(args) -> int:
+    """Recompute history[date]["market"] from the saved full snapshots (data/prices/*.json.gz)."""
+    import gzip
+    import json
+    cfg, hist = store.load_config(), store.load_history()
+    n = 0
+    for f in sorted(store.PRICES.glob("*.json.gz")):
+        date = f.name[:10]
+        if date not in hist:
+            continue
+        with gzip.open(f, "rt", encoding="utf-8") as fh:
+            hist[date]["market"] = market.compute(cfg, json.load(fh))
+        n += 1
+    store.save_history(hist)
+    print(f"[market-backfill] 用 {n} 天的快照重算市場指標")
+    return cmd_render(args)
+
+
 def cmd_render(args) -> int:
     cfg, hist = store.load_config(), store.load_history()
     date, rows = store.latest_snapshot()
@@ -209,6 +229,7 @@ def main(argv=None) -> int:
     lo.add_argument("--no-notify", action="store_true", help="不發通知")
     lo.add_argument("--dry-run", action="store_true", help="只印結果，不寫檔")
     lo.set_defaults(fn=cmd_local)
+    sub.add_parser("market-backfill", help="改了 config.market 之後，用已存的快照重算過去每天的市場指標").set_defaults(fn=cmd_market_backfill)
     sub.add_parser("render", help="用現有資料重新產生 docs/index.html").set_defaults(fn=cmd_render)
     sub.add_parser("notify-test", help="發一則測試通知").set_defaults(fn=cmd_notify_test)
     args = ap.parse_args(argv)

@@ -334,5 +334,308 @@
    ]
   }
  ],
- "purchase_note": "2026-11-28 原價屋最終報價：合計 71,709，現金優惠價 71,519（任搭折 190）"
+ "purchase_note": "2026-11-28 原價屋最終報價：合計 71,709，現金優惠價 71,519（任搭折 190）",
+ "market": {
+  "alerts": true,
+  "exclude": [
+   "拆封",
+   "福利",
+   "盒損",
+   "整新",
+   "展示"
+  ],
+  "groups": [
+   {
+    "name": "NVIDIA Spark",
+    "entries": [
+     {
+      "name": "DGX Spark（GB10）",
+      "mode": "list",
+      "match": [
+       "GB10"
+      ]
+     },
+     {
+      "name": "RTX Spark（N1X）",
+      "mode": "list",
+      "match": [
+       "N1X"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "顯示卡",
+    "entries": [
+     {
+      "name": "RTX 5090",
+      "category": "顯示卡",
+      "match": [
+       "5090"
+      ],
+      "exclude": [
+       "5090D"
+      ]
+     },
+     {
+      "name": "RTX 5080",
+      "category": "顯示卡",
+      "match": [
+       "5080"
+      ],
+      "exclude": [
+       "SUPER"
+      ]
+     },
+     {
+      "name": "RTX 5070 Ti",
+      "category": "顯示卡",
+      "match": [
+       "5070TI"
+      ],
+      "exclude": [
+       "SUPER"
+      ]
+     },
+     {
+      "name": "RTX 5070",
+      "category": "顯示卡",
+      "match": [
+       "5070"
+      ],
+      "exclude": [
+       "5070TI",
+       "SUPER"
+      ]
+     },
+     {
+      "name": "RTX 5060 Ti 16G",
+      "category": "顯示卡",
+      "match": [
+       "5060TI",
+       "16G"
+      ]
+     },
+     {
+      "name": "RX 9070 XT",
+      "category": "顯示卡",
+      "match": [
+       "9070XT"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "CPU",
+    "entries": [
+     {
+      "name": "R7 9700X（你的 CPU）",
+      "category": "CPU",
+      "match": [
+       "9700X"
+      ],
+      "exclude": [
+       "X3D"
+      ]
+     },
+     {
+      "name": "R7 9800X3D",
+      "category": "CPU",
+      "match": [
+       "9800X3D"
+      ]
+     },
+     {
+      "name": "R9 9950X",
+      "category": "CPU",
+      "match": [
+       "9950X"
+      ],
+      "exclude": [
+       "X3D"
+      ]
+     },
+     {
+      "name": "R9 9950X3D",
+      "category": "CPU",
+      "match": [
+       "9950X3D"
+      ],
+      "exclude": [
+       "9950X3D2"
+      ]
+     },
+     {
+      "name": "Ultra 9 285K",
+      "category": "CPU",
+      "match": [
+       "285K"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "記憶體 DDR5",
+    "entries": [
+     {
+      "name": "24G 單條（補第二條用）",
+      "category": "記憶體",
+      "match": [
+       "24G"
+      ],
+      "exclude": [
+       "*2",
+       "x2",
+       "D4",
+       "DDR4",
+       "SO-DIMM",
+       "筆電",
+       "NB"
+      ]
+     },
+     {
+      "name": "32G（16G×2）",
+      "category": "記憶體",
+      "match": [
+       [
+        "16G*2",
+        "16GB*2",
+        "16Gx2",
+        "16GBx2"
+       ]
+      ],
+      "exclude": [
+       "D4",
+       "DDR4",
+       "SO-DIMM",
+       "筆電",
+       "NB"
+      ]
+     },
+     {
+      "name": "48G（24G×2）",
+      "category": "記憶體",
+      "match": [
+       [
+        "24G*2",
+        "24GB*2",
+        "24Gx2",
+        "24GBx2"
+       ]
+      ],
+      "exclude": [
+       "D4",
+       "DDR4",
+       "SO-DIMM",
+       "筆電",
+       "NB"
+      ]
+     },
+     {
+      "name": "64G（32G×2）",
+      "category": "記憶體",
+      "match": [
+       [
+        "32G*2",
+        "32GB*2",
+        "32Gx2",
+        "32GBx2"
+       ]
+      ],
+      "exclude": [
+       "D4",
+       "DDR4",
+       "SO-DIMM",
+       "筆電",
+       "NB"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "SSD",
+    "entries": [
+     {
+      "name": "2TB Gen4",
+      "category": "SSD",
+      "match": [
+       "2TB",
+       [
+        "Gen4",
+        "PCIe4",
+        "PCIe 4.0"
+       ]
+      ],
+      "exclude": [
+       "Gen5",
+       "外接",
+       "散熱片"
+      ]
+     },
+     {
+      "name": "4TB Gen4",
+      "category": "SSD",
+      "match": [
+       "4TB",
+       [
+        "Gen4",
+        "PCIe4",
+        "PCIe 4.0"
+       ]
+      ],
+      "exclude": [
+       "Gen5",
+       "外接",
+       "散熱片"
+      ]
+     },
+     {
+      "name": "2TB Gen5",
+      "category": "SSD",
+      "match": [
+       "2TB",
+       "Gen5"
+      ],
+      "exclude": [
+       "外接",
+       "散熱片"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "電源（升級顯卡用）",
+    "entries": [
+     {
+      "name": "850W 金牌",
+      "category": "電源供應器",
+      "match": [
+       "850W",
+       "金牌"
+      ]
+     },
+     {
+      "name": "1000W 金牌",
+      "category": "電源供應器",
+      "match": [
+       "1000W",
+       "金牌"
+      ]
+     }
+    ]
+   }
+  ],
+  "arrivals": [
+   {
+    "name": "新顯示卡型號",
+    "category": "顯示卡",
+    "regex": "(rtx\\d{4}(?:ti)?(?:super)?|rx\\d{4}(?:xtx|xt|gre)?)"
+   },
+   {
+    "name": "新 CPU 型號",
+    "category": "CPU",
+    "regex": "(r[3579]\\d{4,5}x?(?:3d2?)?|ultra[3579]\\d{3}[a-z]*|i[3579]-?\\d{4,5}[a-z]*)"
+   }
+  ]
+ }
 }
