@@ -6956,11 +6956,11 @@
    },
    "主機板": {
     "min": 1790,
-    "count": 347
+    "count": 346
    },
    "記憶體": {
     "min": 780,
-    "count": 187
+    "count": 188
    },
    "SSD": {
     "min": 1111,
@@ -6972,7 +6972,7 @@
    },
    "電源供應器": {
     "min": 1090,
-    "count": 342
+    "count": 341
    },
    "散熱器": {
     "min": 1,
@@ -6980,10 +6980,10 @@
    },
    "CASE": {
     "min": 790,
-    "count": 716
+    "count": 714
    }
   },
-  "count": 6615,
+  "count": 6601,
   "market": {
    "entries": {
     "DGX Spark（GB10）": {
@@ -6991,10 +6991,6 @@
       {
        "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
        "price": 175900
-      },
-      {
-       "name": "ALTOS BrainSphere GB10 F1 GB10 / 128G / Gen4 4TB SSD",
-       "price": 210000
       },
       {
        "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
@@ -7368,8 +7364,7 @@
       "in_stock": true,
       "url": "https://online.uni-prosperity.com.tw/zh/%E6%8B%93%E7%AB%B9/A504021651301.html",
       "via": "BigGo",
-      "group": "主要通路（BigGo 比價）",
-      "stale": "2026-11-29"
+      "group": "主要通路（BigGo 比價）"
      },
      {
       "source": "順發線上購物",
@@ -7378,8 +7373,7 @@
       "in_stock": true,
       "url": "https://www.isunfar.com.tw/product/?prodseq=380C03",
       "via": "BigGo",
-      "group": "主要通路（BigGo 比價）",
-      "stale": "2026-11-29"
+      "group": "主要通路（BigGo 比價）"
      },
      {
       "source": "momo購物網",
@@ -7388,8 +7382,7 @@
       "in_stock": true,
       "url": "https://www.momoshop.com.tw/TP/TP0005634/goodsDetail/TP00056340007789",
       "via": "BigGo",
-      "group": "主要通路（BigGo 比價）",
-      "stale": "2026-11-29"
+      "group": "主要通路（BigGo 比價）"
      },
      {
       "source": "酷澎 Coupang",
@@ -7398,16 +7391,10 @@
       "in_stock": true,
       "url": "https://coupang.onelink.me/yowQ?pageKey=679015396163587&ctag=679015396163587&itemId=644411306065976&vendorItemId=644411306131492&pid=coupang_partners&c=AF8782393&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF8782393&af_sub5=TWAFSDP&af_click_lookback=7d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D679015396163587%26itemId%3D644411306065976%26vendorItemId%3D644411306131492&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF8782393",
       "via": "BigGo",
-      "group": "主要通路（BigGo 比價）",
-      "stale": "2026-11-29"
+      "group": "主要通路（BigGo 比價）"
      }
     ],
-    "errors": [
-     {
-      "source": "主要通路（BigGo 比價）",
-      "error": "ConnectTimeout"
-     }
-    ]
+    "errors": []
    },
    "ELEGOO Centauri Carbon 2": {
     "best": null,
@@ -7420,7 +7407,8 @@
      },
      {
       "source": "主要通路（BigGo 比價）",
-      "error": "ConnectTimeout"
+      "error": "沒有符合的商品（可能沒賣這個版本）",
+      "nomatch": true
      }
     ]
    }
@@ -7533,8 +7521,7 @@
     "mix": 71709
    }
   },
-  "alerts": [
-   "⚠️ ELEGOO Centauri Carbon 2 今天所有價格來源都失敗：主要通路（BigGo 比價） ConnectTimeout"
-  ]
+  "alerts": [],
+  "alerts_sent": []
  }
 }
