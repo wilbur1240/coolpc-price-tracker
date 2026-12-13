@@ -13702,22 +13702,22 @@
    },
    "顯示卡": {
     "min": 190,
-    "count": 202
+    "count": 198
    },
    "電源供應器": {
     "min": 1250,
-    "count": 355
+    "count": 354
    },
    "散熱器": {
     "min": 1,
-    "count": 180
+    "count": 181
    },
    "CASE": {
     "min": 790,
-    "count": 720
+    "count": 721
    }
   },
-  "count": 6600,
+  "count": 6578,
   "market": {
    "entries": {
     "DGX Spark（GB10）": {
@@ -13792,12 +13792,12 @@
     "RTX 5080": {
      "price": 60888,
      "name": "限搭機｛INNO3D RTX5080 X3｝2617MHz/30cm/三風扇/Dual Slot/註四年",
-     "count": 7
+     "count": 6
     },
     "RTX 5070 Ti": {
      "price": 47990,
      "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年",
-     "count": 8
+     "count": 7
     },
     "RTX 5070": {
      "price": 29500,
@@ -13936,8 +13936,8 @@
       "name": "裝機價｛技嘉 RX9070GRE GAMING OC 12G｝2920MHz/29cm/三風扇/註冊五年保"
      },
      "rx9070": {
-      "price": 26000,
-      "name": "｛華碩 PRIME-RX9070-O16G-EVO｝2610MHz/32cm/三風扇/五年保"
+      "price": 32890,
+      "name": "｛技嘉 RX9070 GAMING OC 16G｝2700MHz/29cm/三風扇/五年保"
      },
      "rx9070xt": {
       "price": 29990,
@@ -14094,7 +14094,8 @@
       "in_stock": true,
       "url": "https://online.uni-prosperity.com.tw/zh/%E6%8B%93%E7%AB%B9/A504021651301.html",
       "via": "BigGo",
-      "group": "主要通路（BigGo 比價）"
+      "group": "主要通路（BigGo 比價）",
+      "stale": "2026-12-13"
      },
      {
       "source": "順發線上購物",
@@ -14103,7 +14104,8 @@
       "in_stock": true,
       "url": "https://www.isunfar.com.tw/product/?prodseq=380C03",
       "via": "BigGo",
-      "group": "主要通路（BigGo 比價）"
+      "group": "主要通路（BigGo 比價）",
+      "stale": "2026-12-13"
      },
      {
       "source": "momo購物網",
@@ -14112,7 +14114,8 @@
       "in_stock": true,
       "url": "https://www.momoshop.com.tw/TP/TP0005634/goodsDetail/TP00056340007789",
       "via": "BigGo",
-      "group": "主要通路（BigGo 比價）"
+      "group": "主要通路（BigGo 比價）",
+      "stale": "2026-12-13"
      },
      {
       "source": "酷澎 Coupang",
@@ -14121,10 +14124,16 @@
       "in_stock": true,
       "url": "https://coupang.onelink.me/yowQ?pageKey=679015396163587&ctag=679015396163587&itemId=644411306065976&vendorItemId=644411306131492&pid=coupang_partners&c=AF8782393&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF8782393&af_sub5=TWAFSDP&af_click_lookback=7d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D679015396163587%26itemId%3D644411306065976%26vendorItemId%3D644411306131492&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF8782393",
       "via": "BigGo",
-      "group": "主要通路（BigGo 比價）"
+      "group": "主要通路（BigGo 比價）",
+      "stale": "2026-12-13"
      }
     ],
-    "errors": []
+    "errors": [
+     {
+      "source": "主要通路（BigGo 比價）",
+      "error": "HTTP 429"
+     }
+    ]
    },
    "ELEGOO Centauri Carbon 2": {
     "best": null,
@@ -14137,8 +14146,7 @@
      },
      {
       "source": "主要通路（BigGo 比價）",
-      "error": "沒有符合的商品（可能沒賣這個版本）",
-      "nomatch": true
+      "error": "HTTP 429"
      }
     ]
    }
@@ -14226,7 +14234,11 @@
     "mix": 71709
    }
   },
-  "alerts": [],
-  "alerts_sent": []
+  "alerts": [
+   "⚠️ ELEGOO Centauri Carbon 2 今天所有價格來源都失敗：主要通路（BigGo 比價） HTTP 429"
+  ],
+  "alerts_sent": [
+   "⚠️ ELEGOO Centauri Carbon 2 今天所有價格來源都失敗：主要通路（BigGo 比價） HTTP 429"
+  ]
  }
 }
