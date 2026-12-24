@@ -19705,5 +19705,620 @@
   },
   "alerts": [],
   "alerts_sent": []
+ },
+ "2026-12-24": {
+  "items": {
+   "CPU": {
+    "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /帶內顯~任搭價~",
+    "price": 10350,
+    "qty": 1,
+    "alts": 0,
+    "cat": "處理器 CPU"
+   },
+   "主機板 B850 ELITE": {
+    "name": "｛技嘉 B850 AORUS ELITE WIFI7｝/ATX/2.5G+Wi-Fi7/註五年/14+2+2相 *優惠至12/31",
+    "price": 7490,
+    "qty": 1,
+    "alts": 0,
+    "cat": "主機板 MB"
+   },
+   "RAM 24GB": {
+    "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+    "price": 9999,
+    "qty": 1,
+    "alts": 1,
+    "cat": "記憶體 RAM"
+   },
+   "SSD KC3000 2TB": null,
+   "散熱器": {
+    "name": "｛利民 Phantom Spirit 120｝7導管(6mm)/雙塔雙扇/高15.7cm/陽極黑上蓋【WXZ】",
+    "price": 1490,
+    "qty": 1,
+    "alts": 0,
+    "cat": "散熱器｜散熱墊｜散熱膏"
+   },
+   "顯示卡 5060Ti 16G": null,
+   "機殼＋電源": {
+    "name": "Montech Air 903 MAX 黑/玻璃透側/E-ATX+Montech GAMMA 3 750W/金牌/ATX3.1電源！",
+    "price": 3590,
+    "qty": 1,
+    "alts": 0,
+    "cat": "CASE 機殼(+電源)"
+   }
+  },
+  "total": 32919,
+  "complete": false,
+  "missing": [
+   "SSD KC3000 2TB",
+   "顯示卡 5060Ti 16G"
+  ],
+  "cat_min": {
+   "CPU": {
+    "min": 2090,
+    "count": 33
+   },
+   "主機板": {
+    "min": 1790,
+    "count": 331
+   },
+   "記憶體": {
+    "min": 780,
+    "count": 178
+   },
+   "SSD": {
+    "min": 1599,
+    "count": 141
+   },
+   "顯示卡": {
+    "min": 190,
+    "count": 197
+   },
+   "電源供應器": {
+    "min": 1250,
+    "count": 357
+   },
+   "散熱器": {
+    "min": 1,
+    "count": 183
+   },
+   "CASE": {
+    "min": 790,
+    "count": 719
+   }
+  },
+  "count": 6564,
+  "market": {
+   "entries": {
+    "DGX Spark（GB10）": {
+     "items": [
+      {
+       "name": "MSI EdgeXpert GB10 / 64G / Gen4 2TB SSD",
+       "price": 179900
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 64G / Gen4 1TB SSD",
+       "price": 185900
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 2TB SSD",
+       "price": 219000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen4 1TB SSD",
+       "price": 225900
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G4 GB10 / 128G / Gen4 4TB SSD",
+       "price": 239000
+      },
+      {
+       "name": "GIGABYTE AI TOP ATOM G5 GB10 / 128G / Gen5 4TB SSD",
+       "price": 259000
+      },
+      {
+       "name": "MSI EdgeXpert GB10 / 128G / Gen5 4TB SSD",
+       "price": 269000
+      },
+      {
+       "name": "ASUS Ascent GX10 GB10 / 128G / Gen5 4TB SSD",
+       "price": 275000
+      },
+      {
+       "name": "NVIDIA DGX Spark GB10 / 128G / Gen4 4TB SSD",
+       "price": 294250
+      }
+     ]
+    },
+    "RTX Spark（N1X）": {
+     "items": [
+      {
+       "name": "HP OmniBook UltraNGAI NVIDIA N1X/64G/1T/16吋/觸控螢幕 鈦墨灰｛16-bk0052NU｝",
+       "price": 149900
+      },
+      {
+       "name": "Lenovo Yoga Pro 9 NVIDIA N1X/64G/1T/15.3吋/雷霆灰｛83SR0039TW｝〈觸控〉",
+       "price": 159990
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 曜夜黑｛H7407BA-1288KN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/1T/14吋 皓月銀｛H7407BA-1688WN1X20｝觸控",
+       "price": 249999
+      },
+      {
+       "name": "微星 Prestige N16 Flip AI+ NVIDIA N1X/128G/2T/16吋/灰｛C1XMT-209TWY｝【翻轉觸控】",
+       "price": 269900
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 曜夜黑｛H7607BA-8888KN1X20｝觸控",
+       "price": 269999
+      },
+      {
+       "name": "華碩 ProArt NVIDIA N1X/128G/2T/16吋 皓月銀｛H7607BA-6666WN1X20｝觸控",
+       "price": 269999
+      }
+     ]
+    },
+    "RTX 5090": {
+     "price": 229990,
+     "name": "限搭機｛微星 RTX5090 32G GAMING TRIO OC｝2497MHz/36cm/三風扇/註五年",
+     "count": 3
+    },
+    "RTX 5080": {
+     "price": 61990,
+     "name": "限搭機｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保",
+     "count": 6
+    },
+    "RTX 5070 Ti": {
+     "price": 47990,
+     "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年",
+     "count": 8
+    },
+    "RTX 5070": {
+     "price": 30888,
+     "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年",
+     "count": 20
+    },
+    "RTX 5060 Ti 16G": {
+     "price": 27590,
+     "name": "｛華碩 PRIME-RTX5060TI-O16G｝2647MHz/31cm/三風扇/註冊五年保固",
+     "count": 9
+    },
+    "RX 9070 XT": {
+     "price": 29990,
+     "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)",
+     "count": 19
+    },
+    "R7 9700X（你的 CPU）": {
+     "price": 10350,
+     "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /帶內顯~任搭價~",
+     "count": 1
+    },
+    "R7 9800X3D": {
+     "price": 14950,
+     "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /帶內顯~任搭價~",
+     "count": 1
+    },
+    "R9 9950X": {
+     "price": 20350,
+     "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /帶內顯",
+     "count": 1
+    },
+    "R9 9950X3D": {
+     "price": 23950,
+     "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /帶內顯",
+     "count": 1
+    },
+    "Ultra 9 285K": {
+     "price": null,
+     "name": null,
+     "count": 0
+    },
+    "24G 單條（補第二條用）": {
+     "price": 9999,
+     "name": "十銓｛T-CREATE EXPERT 引領者 24G DDR5-6000｝/CL28 黑",
+     "count": 2
+    },
+    "32G（16G×2）": {
+     "price": 14700,
+     "name": "｛UMAX 32GB(雙通16GB*2) DDR5 5600｝/CL46 含散熱片, $14500↗",
+     "count": 47
+    },
+    "48G（24G×2）": {
+     "price": 21800,
+     "name": "｛Biwin 佰維 Black Opal DW100 RGB 48GB(雙通24GBx2) DDR5-6000｝CL28 白",
+     "count": 5
+    },
+    "64G（32G×2）": {
+     "price": 29999,
+     "name": "美光｛Micron Crucial PRO 超頻 64GB(雙通32GB*2) DDR5 5600｝/CL46 黑色散熱片",
+     "count": 31
+    },
+    "2TB Gen4": {
+     "price": 7799,
+     "name": "｛致態 ZhiTai Ti600 2TB｝/Gen4/PCIe 4.0/讀7000/寫6000/QLC【五年保】~送疾風暴力吹塵器~",
+     "count": 15
+    },
+    "4TB Gen4": {
+     "price": 13500,
+     "name": "宏碁｛Acer FA200 4TB｝/Gen4 /讀7100/6100/QLC顆粒【五年保】",
+     "count": 9
+    },
+    "2TB Gen5": {
+     "price": 9500,
+     "name": "美光 Micron Crucial｛P510 2TB｝Gen5 PCIe 5.0 讀10000/寫9500/TLC【五年保】",
+     "count": 10
+    },
+    "850W 金牌": {
+     "price": 2390,
+     "name": "｛XPG CORE SHIFT II VE 850W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/5年保",
+     "count": 73
+    },
+    "1000W 金牌": {
+     "price": 2790,
+     "name": "｛振華 COMBAT DG 1000W｝雙8/金牌/直出線/ATX3.1(PCIe 5.1)/主日系/7年 原價$3290！",
+     "count": 28
+    }
+   },
+   "arrivals": {
+    "新顯示卡型號": {
+     "rtx3050": {
+      "price": 8888,
+      "name": "｛INNO3D RTX3050 6GB TWIN X2 V2｝1470MHz/22cm/雙風扇/註四年"
+     },
+     "rtx3060": {
+      "price": 14500,
+      "name": "｛華碩 DUAL-RTX3060-O12G-V2｝1852MHz/20cm/雙風扇/註四年 OC版.時脈高"
+     },
+     "rtx5050": {
+      "price": 13590,
+      "name": "｛微星 RTX5050 8G SHADOW 2X OC｝2617MHz/20cm/雙風扇/註冊四年保"
+     },
+     "rtx5060": {
+      "price": 16888,
+      "name": "｛INNO3D RTX5060 8GB TWIN X2 V2｝2497MHz/23cm/註四年/雙風扇"
+     },
+     "rtx5060ti": {
+      "price": 19488,
+      "name": "｛INNO3D RTX5060Ti 8GB TWIN X2｝2572MHz/25cm/註四年/雙風扇"
+     },
+     "rtx5070": {
+      "price": 30888,
+      "name": "｛INNO3D RTX5070 TWIN X2｝2512MHz/25cm/雙風扇/註四年"
+     },
+     "rtx5070ti": {
+      "price": 47990,
+      "name": "限搭機｛技嘉 RTX5070Ti WINDFORCE OC SFF 16G｝2497MHz/31cm/三風扇/註四年"
+     },
+     "rtx5080": {
+      "price": 61990,
+      "name": "限搭機｛技嘉 RTX5080 WINDFORCE OC V2 SFF 16G｝2670MHz/31cm/三風扇/註冊四年保"
+     },
+     "rtx5090": {
+      "price": 229990,
+      "name": "限搭機｛微星 RTX5090 32G GAMING TRIO OC｝2497MHz/36cm/三風扇/註五年"
+     },
+     "rx7650gre": {
+      "price": 13590,
+      "name": "｛撼訊 RX7650GRE 8G-L/OC Hellhound 暗黑犬｝2755MHz/24cm/雙風扇/註四年"
+     },
+     "rx9060xt": {
+      "price": 17490,
+      "name": "藍寶石 脈動 PULSE RX9060XT GAMING OC 8GB(3290MHz/25cm/雙風扇/註五年)金屬背板"
+     },
+     "rx9070gre": {
+      "price": 19990,
+      "name": "裝機價｛技嘉 RX9070GRE GAMING OC 12G｝2920MHz/29cm/三風扇/註冊五年保"
+     },
+     "rx9070": {
+      "price": 32890,
+      "name": "｛技嘉 RX9070 GAMING OC 16G｝2700MHz/29cm/三風扇/五年保"
+     },
+     "rx9070xt": {
+      "price": 29990,
+      "name": "任搭價｛Acer NITRO RX9070XT 16G OC｝3100MHz/30cm/三風扇/三年保)"
+     }
+    },
+    "新 CPU 型號": {
+     "ultra5225f": {
+      "price": 4500,
+      "name": "｛Intel Core Ultra 5 225F｝【10核】3.3G(↑4.9G) /20M /無內顯【代理盒裝】"
+     },
+     "ultra5225": {
+      "price": 5600,
+      "name": "｛Intel Core Ultra 5 225｝【10核】3.3G(↑4.9G) /20M /帶內顯【代理盒裝】"
+     },
+     "ultra5250kplus": {
+      "price": 7150,
+      "name": "｛Intel Core Ultra 5 250K Plus｝【18核】4.2G(↑5.3G) /30M /帶內顯.K版無扇【代理盒裝】"
+     },
+     "ultra7270kplus": {
+      "price": 11400,
+      "name": "｛Intel Core Ultra 7 270K Plus｝【24核】3.7G(↑5.4G) /36M /帶內顯.K版無扇【代理盒裝】"
+     },
+     "i3-14100": {
+      "price": 4080,
+      "name": "｛Intel i3-14100｝【4核/8緒】3.5GHz(↑4.7GHz) /12M /帶內顯 /60W 【代理盒裝】"
+     },
+     "i5-14400f": {
+      "price": 4990,
+      "name": "｛Intel i5-14400F｝【10核/16緒】2.5GHz(↑4.7G) /20M /無內顯 /65W 【代理盒裝】"
+     },
+     "i5-14400": {
+      "price": 5990,
+      "name": "｛Intel i5-14400｝【10核/16緒】2.5GHz(↑4.7G) /20M /帶內顯 /65W 【代理盒裝】"
+     },
+     "i7-14700": {
+      "price": 9999,
+      "name": "｛Intel i7-14700｝【20核/28緒】2.1GHz(↑5.4G) /33M /帶內顯 /65W 【代理盒裝】"
+     },
+     "i5-12400": {
+      "price": 5580,
+      "name": "｛Intel i5-12400｝【6核/12緒】2.5G(↑4.4G) /18M /帶內顯 /65w 【代理盒裝】"
+     },
+     "r53400": {
+      "price": 2090,
+      "name": "｛AMD R5 3400G｝代理盒裝【4核/8緒】3.7G(↑4.2G)65W/12nm/帶內顯"
+     },
+     "r55600x": {
+      "price": 3990,
+      "name": "｛AMD R5 5600X MPK｝代理散裝含風扇【6核/12緒】3.7G(↑4.6G)/無內顯"
+     },
+     "r75800x3d": {
+      "price": 11790,
+      "name": "｛AMD R7 5800X3D｝十週年盒裝紀念【8核/16緒】3.4G(↑4.5G)105W/7nm/無內顯"
+     },
+     "r57500": {
+      "price": 4590,
+      "name": "｛AMD R5 7500F MPK｝代理散裝含風扇【6核/12緒】3.7G(↑5.0G)/無內顯~任搭價~"
+     },
+     "r77700": {
+      "price": 6840,
+      "name": "｛AMD R7 7700 MPK｝代理散裝含風扇【8核/16緒】3.8G(↑5.3G)65W/帶內顯~任搭價~"
+     },
+     "r77800x3d": {
+      "price": 10290,
+      "name": "｛AMD R7 7800X3D｝代理散裝無扇【8核/16緒】4.2G(↑5.0G)96M/120W/帶內顯"
+     },
+     "r58400": {
+      "price": 4450,
+      "name": "｛AMD R5 8400F｝代理盒裝【6核/12緒】4.2G(↑4.7G)65W/無內顯"
+     },
+     "r58600": {
+      "price": 6550,
+      "name": "｛AMD R5 8600G盒｝代理盒裝【6核/12緒】4.3G(↑5.0G)65W /帶內顯 /帶NPU"
+     },
+     "r59600x": {
+      "price": 7250,
+      "name": "｛AMD R5 9600X｝代理盒裝【6核/12緒】3.9G(↑5.4G)65W /帶內顯~任搭價~"
+     },
+     "r79700x": {
+      "price": 10350,
+      "name": "｛AMD R7 9700X｝代理盒裝【8核/16緒】3.8G(↑5.5G)65W /帶內顯~任搭價~"
+     },
+     "r99900x": {
+      "price": 14450,
+      "name": "｛AMD R9 9900X｝代理盒裝【12核/24緒】4.4G(↑5.6G)120W /帶內顯"
+     },
+     "r99950x": {
+      "price": 20350,
+      "name": "｛AMD R9 9950X｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /帶內顯"
+     },
+     "r79800x3d": {
+      "price": 14950,
+      "name": "｛AMD R7 9800X3D｝代理盒裝【8核/16緒】4.7G(↑5.2G)120W /96M /帶內顯~任搭價~"
+     },
+     "r79850x3d": {
+      "price": 17050,
+      "name": "｛AMD R7 9850X3D｝代理盒裝【8核/16緒】4.7G(↑5.6G)120W/96M/帶內顯"
+     },
+     "r99900x3d": {
+      "price": 20450,
+      "name": "｛AMD R9 9900X3D｝代理盒裝【12核/24緒】4.4G(↑5.5G)120W /帶內顯"
+     },
+     "r99950x3d": {
+      "price": 23950,
+      "name": "｛AMD R9 9950X3D｝代理盒裝【16核/32緒】4.3G(↑5.7G)170W /帶內顯"
+     },
+     "r99950x3d2": {
+      "price": 31450,
+      "name": "｛AMD R9 9950X3D2｝代理盒裝【16核/32緒】4.3G(↑5.6G)200W /帶內顯"
+     }
+    }
+   }
+  },
+  "products": {
+   "Bambu Lab P2S": {
+    "best": {
+     "source": "3DMart（台灣總代理）",
+     "title": "拓竹 Bambu Lab P2S 3D列印機系列（P2S）",
+     "price": 22000,
+     "in_stock": true,
+     "url": "https://3dmart.com.tw/products/bambu-lab-p2s-3d-printer-full",
+     "group": "3DMart（台灣總代理）"
+    },
+    "offers": [
+     {
+      "source": "3DMart（台灣總代理）",
+      "title": "拓竹 Bambu Lab P2S 3D列印機系列（P2S）",
+      "price": 22000,
+      "in_stock": true,
+      "url": "https://3dmart.com.tw/products/bambu-lab-p2s-3d-printer-full",
+      "group": "3DMart（台灣總代理）"
+     },
+     {
+      "source": "momo購物網",
+      "title": "【Bambu Lab】【領券再折】P2S/P2S Combo 3D列印機 廠商配送",
+      "price": 23000,
+      "in_stock": true,
+      "url": "https://www.momoshop.com.tw/TP/TP0005634/goodsDetail/TP00056340007789",
+      "via": "BigGo",
+      "group": "主要通路（BigGo 比價）"
+     },
+     {
+      "source": "Kidendesign 起點設計",
+      "title": "拓竹Bambu Lab P2S /P2S Combo 3D列印機（P2S / 單機）",
+      "price": 23500,
+      "in_stock": false,
+      "url": "https://shop.kidendesign.com/products/bambu-lab-p2s",
+      "group": "Kidendesign 起點設計"
+     },
+     {
+      "source": "天馬科技",
+      "title": "拓竹Bambu Lab P2S /P2S Combo 3D列印機（P2S）",
+      "price": 23500,
+      "in_stock": true,
+      "url": "https://shop.teama.com.tw/products/bambu-lab-p2s-p2s-combo",
+      "group": "天馬科技"
+     },
+     {
+      "source": "萬家福線上購物",
+      "title": "[拓竹Bambu Lab ]P2S 3D列印機",
+      "price": 23500,
+      "in_stock": true,
+      "url": "https://online.uni-prosperity.com.tw/zh/%E6%8B%93%E7%AB%B9/A504021651301.html",
+      "via": "BigGo",
+      "group": "主要通路（BigGo 比價）"
+     },
+     {
+      "source": "順發線上購物",
+      "title": "(客訂品)Bambu Lab P2S 3D列印機",
+      "price": 23500,
+      "in_stock": true,
+      "url": "https://www.isunfar.com.tw/product/?prodseq=380C03",
+      "via": "BigGo",
+      "group": "主要通路（BigGo 比價）"
+     },
+     {
+      "source": "蝦皮商城",
+      "title": "Bambu Lab P2S 3D列印機 廠商配送",
+      "price": 24500,
+      "in_stock": true,
+      "url": "https://shopee.tw/product/116026822/46612375953",
+      "via": "BigGo",
+      "group": "主要通路（BigGo 比價）"
+     },
+     {
+      "source": "酷澎 Coupang",
+      "title": "Bambu Lab P2S 3D列印機 5吋觸控螢幕 支援工程材料列印 手機遠端管理 AI列印異常偵測 黑灰",
+      "price": 24500,
+      "in_stock": true,
+      "url": "https://coupang.onelink.me/yowQ?pageKey=753425805230129&ctag=753425805230129&itemId=753425805230130&vendorItemId=753425805328423&pid=coupang_partners&c=AF8782393&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF8782393&af_sub5=TWAFSDP&af_click_lookback=7d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D753425805230129%26itemId%3D753425805230130%26vendorItemId%3D753425805328423&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF8782393",
+      "via": "BigGo",
+      "group": "主要通路（BigGo 比價）"
+     }
+    ],
+    "errors": []
+   },
+   "ELEGOO Centauri Carbon 2": {
+    "best": null,
+    "offers": [],
+    "errors": [
+     {
+      "source": "3D列印基地站",
+      "error": "GitHub 主機在美國，這個來源擋海外連線；只在台灣 IP 執行時抓取",
+      "skipped": true
+     },
+     {
+      "source": "主要通路（BigGo 比價）",
+      "error": "沒有符合的商品（可能沒賣這個版本）",
+      "nomatch": true
+     }
+    ]
+   }
+  },
+  "chains": {
+   "items": {
+    "CPU": {
+     "順發": null,
+     "PChome 24h": {
+      "title": "AMD 超微 Ryzen 7 9700X 8核/16緒 處理器《3.8GHz/40M/65W/AM5》(代理商貨)",
+      "price": 11550,
+      "url": "https://24h.pchome.com.tw/prod/DSBC0B-A900I9980"
+     },
+     "欣亞": {
+      "title": "AMD【8核】Ryzen7 9700X",
+      "price": 10350,
+      "url": "https://www.sinya.com.tw/prod/201530"
+     }
+    },
+    "主機板 B850 ELITE": {
+     "順發": null,
+     "PChome 24h": {
+      "title": "GIGABYTE 技嘉 B850 AORUS ELITE WIFI7 主機板",
+      "price": 7990,
+      "url": "https://24h.pchome.com.tw/prod/DSAJ9P-A900J0F9G"
+     },
+     "欣亞": null
+    },
+    "RAM 24GB": {
+     "順發": null,
+     "PChome 24h": null,
+     "欣亞": null
+    },
+    "SSD KC3000 2TB": {
+     "順發": null,
+     "PChome 24h": {
+      "title": "Kingston 金士頓 KC3000 2TB PCIe 4.0 NVMe M.2 SSD (SKC3000D/2048G)",
+      "price": 11966,
+      "url": "https://24h.pchome.com.tw/prod/DRAH6Y-A900C20IQ"
+     },
+     "欣亞": {
+      "title": "金士頓 Kingston KC3000 2TB",
+      "price": 11000,
+      "url": "https://www.sinya.com.tw/prod/166266"
+     }
+    },
+    "散熱器": {
+     "順發": null,
+     "PChome 24h": {
+      "title": "Thermalright 利民 Phantom Spirit 120 7導管 280W 散熱器(高15.7)",
+      "price": 1490,
+      "url": "https://24h.pchome.com.tw/prod/DSBC1T-A900GKFM5"
+     },
+     "欣亞": {
+      "title": "利民 Phantom Spirit 120",
+      "price": 1490,
+      "url": "https://www.sinya.com.tw/prod/190249"
+     }
+    },
+    "顯示卡 5060Ti 16G": {
+     "順發": null,
+     "PChome 24h": {
+      "title": "ASUS 華碩 PRIME GeForce RTX 5060 Ti 16GB GDDR7 顯示卡",
+      "price": 26590,
+      "url": "https://24h.pchome.com.tw/prod/DRADKY-1900KC64J"
+     },
+     "欣亞": {
+      "title": "華碩 PRIME-RTX5060TI-16G",
+      "price": 26590,
+      "url": "https://www.sinya.com.tw/prod/211358"
+     }
+    }
+   },
+   "errors": [],
+   "skipped": [
+    "順發"
+   ],
+   "totals": {
+    "stores": {
+     "原價屋": null,
+     "順發": null,
+     "PChome 24h": null,
+     "欣亞": null
+    },
+    "mix": 70509
+   }
+  },
+  "alerts": [
+   "📉 降 Bambu Lab P2S 最低價 -6.4%：23,500 → 22,000（3DMart（台灣總代理））",
+   "🏆 Bambu Lab P2S 創追蹤以來新低：22,000（3DMart（台灣總代理））"
+  ],
+  "alerts_sent": [
+   "📉 降 Bambu Lab P2S 最低價 -6.4%：23,500 → 22,000（3DMart（台灣總代理））",
+   "🏆 Bambu Lab P2S 創追蹤以來新低：22,000（3DMart（台灣總代理））"
+  ]
  }
 }
